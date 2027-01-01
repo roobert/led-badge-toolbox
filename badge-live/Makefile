@@ -15,3 +15,6 @@ test: app
 	clang $(FLAGS) tests.m $(SRC) -o build/tests
 	build/tests
 include Core.mk
+
+IOS_SCHEME = BadgeLive
+include ../ios.mk

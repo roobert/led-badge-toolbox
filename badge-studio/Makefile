@@ -21,3 +21,6 @@ test: app
 	build/frames
 
 include Core.mk
+
+IOS_SCHEME = BadgeStudio
+include ../ios.mk

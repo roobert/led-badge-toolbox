@@ -12,7 +12,11 @@ Create animations and stream live data to 44 × 11 LED badges from macOS, iPhone
 
 ## Get started
 
-With macOS developer tools installed, run the commands for your app from the repository root.
+Run the commands below from the repository root.
+
+### macOS
+
+Install the Xcode Command Line Tools to build and run the Mac apps.
 
 **Badge Studio** supports stock USB uploads.
 
@@ -28,7 +32,31 @@ make -C badge-live test
 make -C badge-live run
 ```
 
-For iPhone and iPad, follow the [Studio](badge-studio/ios/) or [Live](badge-live/ios/) setup guide. Both Xcode projects use [Badge Core](badge-core/) directly. The Mac apps that use Core include source snapshots.
+### iPhone and iPad
+
+Install Xcode with an iOS 17 or later simulator runtime and Python 3. Both apps use [Badge Core](badge-core/) directly. You can preview content in Simulator. Use a physical device to connect to a badge over Bluetooth.
+
+**Run in Simulator**
+
+```sh
+make -C badge-studio ios-run
+make -C badge-live ios-run
+```
+
+Use `ios-build` to compile without launching or `ios-test` to run the tests. By default, the commands prefer a running simulator, then the latest installed iOS runtime. To choose one, run `xcrun simctl list devices available` and append `SIMULATOR=<UDID>` to `ios-run` or `ios-test`.
+
+**Install and launch on a device**
+
+Open [BadgeStudio.xcodeproj](badge-studio/ios/BadgeStudio.xcodeproj) or [BadgeLive.xcodeproj](badge-live/ios/BadgeLive.xcodeproj) in Xcode. Under **Signing & Capabilities**, select your team and enable automatic signing for the app and, for Live, the BadgeLiveStatus extension. If you change Live’s bundle ID, keep the extension ID equal to the new ID followed by `.status`.
+
+Connect and unlock a paired iPhone or iPad with Developer Mode enabled. Run the command for your app.
+
+```sh
+make -C badge-studio ios-deploy
+make -C badge-live ios-deploy
+```
+
+If several devices are available, run `xcrun xctrace list devices` and append `DEVICE=<UDID>` to select one. See the [Studio](badge-studio/ios/) and [Live](badge-live/ios/) guides for Bluetooth setup.
 
 ## Build B1144C firmware on macOS
 
