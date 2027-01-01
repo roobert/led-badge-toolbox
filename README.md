@@ -23,12 +23,67 @@ Studio supports stock USB uploads. Live requires [streaming firmware](https://gi
 
 For iPhone and iPad, follow the [Studio](badge-studio/ios/) or [Live](badge-live/ios/) setup guide. Both Xcode projects use [Badge Core](badge-core/) directly. The Mac apps that use Core include source snapshots.
 
-## Simulator
+## Build B1144C firmware on macOS
 
-The simulator uses a separate firmware checkout. Follow the [simulator guide](badge-simulator/) for dependencies, then prepare the pinned revision from the toolbox root.
+Run the commands below from the **toolbox root**. The [firmware fork](https://github.com/roobert/badgemagic-firmware/tree/b1144c) and compiler live in separate, Git-ignored directories alongside the apps. You only need the cross-compiler to build an image for a physical badge.
+
+### Get the firmware
+
+Clone the fork once, keeping its tags for the firmware version string.
 
 ```sh
-git clone https://github.com/roobert/badgemagic-firmware.git badgemagic-firmware
-git -C badgemagic-firmware checkout "$(cat badge-simulator/firmware.rev)"
-make -C badge-simulator test
+git clone --branch b1144c https://github.com/roobert/badgemagic-firmware.git badgemagic-firmware
 ```
+
+To update an existing checkout, save any local edits first, then run
+
+```sh
+git -C badgemagic-firmware switch b1144c
+git -C badgemagic-firmware pull --ff-only origin b1144c
+```
+
+### Set up the compiler
+
+Install Xcode Command Line Tools, Python 3 and Zig 0.16.0. The Mac build uses **MounRiver 1.92, GCC 8.2.0** for Intel Macs. Apple silicon requires Rosetta.
+
+Download [riscv-none-embed-gcc-8-mac-1.92.zip](https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/download/1.92-toolchain/riscv-none-embed-gcc-8-mac-1.92.zip) from the [community mirror](https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/tag/1.92-toolchain). Extract it and place the directory containing `bin/`, `lib/` and `libexec/` at `./riscv-none-embed-gcc-8-mac-1.92/`. Keep those directories together because the compiler loads bundled libraries by relative path.
+
+**Toolchain verification.** The development Mac built firmware revision `1eaca69` with this compiler version, but `codesign --verify` reported invalid signatures on the installed GCC and several companion tools. We haven't established whether the local files differ from the archive. No local patch is documented. If macOS rejects a tool, verify its provenance before proceeding.
+
+```sh
+zig version
+./riscv-none-embed-gcc-8-mac-1.92/bin/riscv-none-embed-gcc --version
+```
+
+### Compile and check the image
+
+```sh
+make -C badgemagic-firmware -j6 b1144c \
+  PREFIX=../riscv-none-embed-gcc-8-mac-1.92/bin/riscv-none-embed-
+```
+
+The trailing hyphen in `PREFIX` matters. Make runs inside `badgemagic-firmware/` and appends tool names such as `gcc` and `objcopy`. The default build omits the splash animation, clock and games. Append `SPLASH=1`, `CLOCK=1` or `GAMES=1` to enable individual [build options](https://github.com/roobert/badgemagic-firmware/blob/b1144c/B1144C.md#build-options).
+
+The first build downloads the pinned WCH BLE header and library and checks their SHA-256 hashes. For offline rebuilds, keep both `CH58xBLE_LIB.h` and `LIBCH58xBLE.a` in `badgemagic-firmware/build/wch-2.13/`, or set `WCH_BLE_DIR` to the absolute path of a directory containing both files.
+
+To compare the image with its checksum receipt, run
+
+```sh
+(
+  cd badgemagic-firmware/build/b1144c || exit 1
+  awk '{print $NF "  badgemagic-ch582.bin"}' badgemagic-ch582.bin.b1144c | shasum -a 256 -c -
+)
+```
+
+**Before flashing**, check the [board requirements](https://github.com/roobert/badgemagic-firmware/blob/b1144c/B1144C.md#is-this-your-badge). Overwriting the factory firmware is irreversible. In [Badge Manager](badge-manager/), choose `badgemagic-firmware/build/b1144c/badgemagic-ch582.bin` and leave the matching `.bin.b1144c` receipt beside it.
+
+## Simulator
+
+Follow the [simulator guide](badge-simulator/) for dependencies. After cloning the firmware above, create a separate working directory at the [pinned revision](badge-simulator/firmware.rev). This leaves the main firmware checkout on `b1144c`.
+
+```sh
+git -C badgemagic-firmware worktree add --detach build/simulator-source "$(cat badge-simulator/firmware.rev)"
+make -C badge-simulator test FIRMWARE_DIR=../badgemagic-firmware/build/simulator-source
+```
+
+Create the worktree only once. If the pin changes, update it with `git -C badgemagic-firmware/build/simulator-source switch --detach "$(cat badge-simulator/firmware.rev)"` from the toolbox root. Use the same `FIRMWARE_DIR` when running `make -C badge-simulator run`.
