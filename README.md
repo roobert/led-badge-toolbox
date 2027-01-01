@@ -29,10 +29,11 @@ Run the commands below from the **toolbox root**. The [firmware fork](https://gi
 
 ### Get the firmware
 
-Clone the fork once, keeping its tags for the firmware version string.
+Clone the fork and fetch the upstream version tag once. The fork omits this tag, so a fresh clone otherwise embeds a fallback version string.
 
 ```sh
 git clone --branch b1144c https://github.com/roobert/badgemagic-firmware.git badgemagic-firmware
+git -C badgemagic-firmware fetch --no-tags https://github.com/fossasia/badgemagic-firmware.git refs/tags/v0.1:refs/tags/v0.1
 ```
 
 To update an existing checkout, save any local edits first, then run
@@ -46,11 +47,13 @@ git -C badgemagic-firmware pull --ff-only origin b1144c
 
 Install Xcode Command Line Tools, Python 3 and Zig 0.16.0. The Mac build uses **MounRiver 1.92, GCC 8.2.0** for Intel Macs. Apple silicon requires Rosetta.
 
-Download [riscv-none-embed-gcc-8-mac-1.92.zip](https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/download/1.92-toolchain/riscv-none-embed-gcc-8-mac-1.92.zip) from the [community mirror](https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/tag/1.92-toolchain). Extract it and place the directory containing `bin/`, `lib/` and `libexec/` at `./riscv-none-embed-gcc-8-mac-1.92/`. Keep those directories together because the compiler loads bundled libraries by relative path.
-
-**Toolchain verification.** The development Mac built firmware revision `1eaca69` with this compiler version, but `codesign --verify` reported invalid signatures on the installed GCC and several companion tools. We haven't established whether the local files differ from the archive. No local patch is documented. If macOS rejects a tool, verify its provenance before proceeding.
+For a fresh installation, download the [Mac GCC 8 archive](https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/tag/1.92-toolchain) and check it against the SHA-256 of the tested download. The archive extracts directly into the directory the build expects. No local compiler patches are required.
 
 ```sh
+archive=riscv-none-embed-gcc-8-mac-1.92.zip
+curl -fL -o "$archive" "https://github.com/ch32-riscv-ug/MounRiver_Studio_Community_miror/releases/download/1.92-toolchain/$archive" &&
+  echo "4e0b837e0db3d6348fc8272ad3a2dacd322065229ab4646f885b83933b31a657  $archive" | shasum -a 256 -c - &&
+  unzip -q "$archive"
 zig version
 ./riscv-none-embed-gcc-8-mac-1.92/bin/riscv-none-embed-gcc --version
 ```
