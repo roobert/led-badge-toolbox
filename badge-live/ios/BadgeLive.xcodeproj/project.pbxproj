@@ -1,0 +1,764 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B2BB5442942D8CD3AC7D74E /* StreamAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A35397FBD4C20B06631EB26 /* StreamAttributes.swift */; };
+		26BBEF3BF7FC7DB13F495613 /* BadgeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C518401666706EAF2556EFB /* BadgeViews.swift */; };
+		3723844724E64EFA236AE0A4 /* Sources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29870C0E326054A8D59E881D /* Sources.swift */; };
+		435AB862F0E621A22EB818C1 /* Stream.m in Sources */ = {isa = PBXBuildFile; fileRef = FAE37CC0D919BDBA57F6C910 /* Stream.m */; };
+		49D1C32A3D061016522B5EFB /* BadgeCore.m in Sources */ = {isa = PBXBuildFile; fileRef = 1138EF90262B7A2F34FB5E10 /* BadgeCore.m */; };
+		59A010EBB0EC1D1256FD104A /* StreamActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FC48F2CE487410C064827AD /* StreamActivity.swift */; };
+		59ECBADB64F3D929A6A41145 /* BadgeFrames.m in Sources */ = {isa = PBXBuildFile; fileRef = CF3BB814CE83ADCF08E48A70 /* BadgeFrames.m */; };
+		5A7E9EDD4E642F181A11BA3E /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AC4838FFC9562A6BBF6E462 /* CoreLocation.framework */; };
+		5ED75DED7B1F3B33C587073B /* BadgeLiveStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 064110C7A70B58266C4B6039 /* BadgeLiveStatus.swift */; };
+		6D4294FE83F0957B777CE2DF /* LiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA74EBE1F053D3B7280B6474 /* LiveView.swift */; };
+		7F8A5224B222253DDA22ED1E /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 609C75658B726A91A9076557 /* CoreBluetooth.framework */; };
+		9864B047AD90F230DDC71A91 /* Radio.swift in Sources */ = {isa = PBXBuildFile; fileRef = E33EA947C317C0B8DFB68EFA /* Radio.swift */; };
+		9C372B1F380997844EE34610 /* StreamingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8F25764CD496C6B893B4D9 /* StreamingTests.swift */; };
+		A23D85E1EBC24DEE511FBADF /* Rotation.c in Sources */ = {isa = PBXBuildFile; fileRef = 0917C9B47D7E2C6362BD6EA8 /* Rotation.c */; };
+		A3B85C371AC82857E3D79A61 /* BadgeBluetooth.m in Sources */ = {isa = PBXBuildFile; fileRef = 6CDBB8AD0201422E9EEE6631 /* BadgeBluetooth.m */; };
+		A6A0C2988924A5A2DBF1441A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 47C16F8154ED05BD93388401 /* Assets.xcassets */; };
+		AEAC5C75F1C8C065E29843C4 /* LiveSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8700C56740F7899C8C97D3B /* LiveSession.swift */; };
+		B04CA8AB4928F518B42BECAF /* LiveUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 445C3C21D0DCD70F5084DEFB /* LiveUITests.swift */; };
+		B38F0588E0ADE31BF99710EA /* BadgeLiveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3DB2B6B5106000862E13F6A /* BadgeLiveApp.swift */; };
+		C748F47270A7FCB587D699CF /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBF4213A86B17E683B4F6A46 /* Location.swift */; };
+		C8C873C7453272A963066E27 /* StreamAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A35397FBD4C20B06631EB26 /* StreamAttributes.swift */; };
+		D154285C454F3B1F0833CFD8 /* LiveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A38FFEEDA7BD14C29894ED2 /* LiveTests.swift */; };
+		F46B30BFA70FA4658D10EE89 /* draw.c in Sources */ = {isa = PBXBuildFile; fileRef = 87A2B11E2275FB225F9D7869 /* draw.c */; };
+		FE3743DE15DDA0A0C51E6195 /* BadgeLiveStatus.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 086D17C73F9563CF12E1A8A2 /* BadgeLiveStatus.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		127208B5AC3264C78789DD9A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D98F5EC953ED17B97F582F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15A7FBE99F8C70DD91523C17;
+			remoteInfo = BadgeLive;
+		};
+		53808D6483969CDCC2DA45DA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D98F5EC953ED17B97F582F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15A7FBE99F8C70DD91523C17;
+			remoteInfo = BadgeLive;
+		};
+		B0ECE7B81B0E67963800CFC4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D98F5EC953ED17B97F582F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC6EA5F197766466FC6E8C9B;
+			remoteInfo = BadgeLiveStatus;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		008755B9D187C69C5027C4A1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FE3743DE15DDA0A0C51E6195 /* BadgeLiveStatus.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		064110C7A70B58266C4B6039 /* BadgeLiveStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeLiveStatus.swift; sourceTree = "<group>"; };
+		086D17C73F9563CF12E1A8A2 /* BadgeLiveStatus.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BadgeLiveStatus.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		08CDE638031A6B4DAAF0548C /* BadgeLiveUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BadgeLiveUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0917C9B47D7E2C6362BD6EA8 /* Rotation.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = Rotation.c; sourceTree = "<group>"; };
+		0A35397FBD4C20B06631EB26 /* StreamAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamAttributes.swift; sourceTree = "<group>"; };
+		0B8F25764CD496C6B893B4D9 /* StreamingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingTests.swift; sourceTree = "<group>"; };
+		0FC48F2CE487410C064827AD /* StreamActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamActivity.swift; sourceTree = "<group>"; };
+		1138EF90262B7A2F34FB5E10 /* BadgeCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeCore.m; sourceTree = "<group>"; };
+		1913FA1FE0827F967FE82C30 /* BadgeBluetooth.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeBluetooth.h; sourceTree = "<group>"; };
+		1AC4838FFC9562A6BBF6E462 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		2017DEC8256B46C796EE9B4F /* BadgeFrames.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeFrames.h; sourceTree = "<group>"; };
+		29870C0E326054A8D59E881D /* Sources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources.swift; sourceTree = "<group>"; };
+		30C762CF3C1D479673BB5A15 /* BadgeMobile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeMobile.h; sourceTree = "<group>"; };
+		445C3C21D0DCD70F5084DEFB /* LiveUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveUITests.swift; sourceTree = "<group>"; };
+		47C16F8154ED05BD93388401 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5C518401666706EAF2556EFB /* BadgeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeViews.swift; sourceTree = "<group>"; };
+		609C75658B726A91A9076557 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		6A9D797911CBFC9A434CAA3C /* Stream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Stream.h; sourceTree = "<group>"; };
+		6CDBB8AD0201422E9EEE6631 /* BadgeBluetooth.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeBluetooth.m; sourceTree = "<group>"; };
+		87A2B11E2275FB225F9D7869 /* draw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = draw.c; sourceTree = "<group>"; };
+		8A38FFEEDA7BD14C29894ED2 /* LiveTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTests.swift; sourceTree = "<group>"; };
+		A48A780B18CCB105B87CDC61 /* BadgeLive.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BadgeLive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3DB2B6B5106000862E13F6A /* BadgeLiveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeLiveApp.swift; sourceTree = "<group>"; };
+		CF3BB814CE83ADCF08E48A70 /* BadgeFrames.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeFrames.m; sourceTree = "<group>"; };
+		D8700C56740F7899C8C97D3B /* LiveSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSession.swift; sourceTree = "<group>"; };
+		D8E8C5848BC25781833F9CD2 /* BadgeCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeCore.h; sourceTree = "<group>"; };
+		DC9402CC4767BDF8E149D536 /* badge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = badge.h; sourceTree = "<group>"; };
+		DD3A7FA3871D83794CAB097D /* BadgeLiveTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BadgeLiveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E33EA947C317C0B8DFB68EFA /* Radio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Radio.swift; sourceTree = "<group>"; };
+		FA74EBE1F053D3B7280B6474 /* LiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveView.swift; sourceTree = "<group>"; };
+		FAE37CC0D919BDBA57F6C910 /* Stream.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Stream.m; sourceTree = "<group>"; };
+		FBF4213A86B17E683B4F6A46 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		54DF542870201ADB96B0C318 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F8A5224B222253DDA22ED1E /* CoreBluetooth.framework in Frameworks */,
+				5A7E9EDD4E642F181A11BA3E /* CoreLocation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04AFF62FBD96375E99F3A2C6 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				8A38FFEEDA7BD14C29894ED2 /* LiveTests.swift */,
+				0B8F25764CD496C6B893B4D9 /* StreamingTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		39F7216156D6019D950F3945 = {
+			isa = PBXGroup;
+			children = (
+				47C16F8154ED05BD93388401 /* Assets.xcassets */,
+				C4F27531B2B7A3318F77111C /* ios */,
+				F219DFE44AACE58382A50392 /* Shared */,
+				706187BD059C2B5BF00406E5 /* Sources */,
+				83EDBF815C7C3BF9F5B380CF /* src */,
+				D593B4D0C3F6D1EF9969EFFE /* Status */,
+				04AFF62FBD96375E99F3A2C6 /* Tests */,
+				919619F98C2C82D7E8C915C1 /* UITests */,
+				C840F5E94B571ECAE47C473A /* Frameworks */,
+				9379F538A1FD560941C5A3C1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		706187BD059C2B5BF00406E5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B3DB2B6B5106000862E13F6A /* BadgeLiveApp.swift */,
+				D8700C56740F7899C8C97D3B /* LiveSession.swift */,
+				FA74EBE1F053D3B7280B6474 /* LiveView.swift */,
+				FBF4213A86B17E683B4F6A46 /* Location.swift */,
+				0917C9B47D7E2C6362BD6EA8 /* Rotation.c */,
+				29870C0E326054A8D59E881D /* Sources.swift */,
+				0FC48F2CE487410C064827AD /* StreamActivity.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		83EDBF815C7C3BF9F5B380CF /* src */ = {
+			isa = PBXGroup;
+			children = (
+				DC9402CC4767BDF8E149D536 /* badge.h */,
+				1913FA1FE0827F967FE82C30 /* BadgeBluetooth.h */,
+				6CDBB8AD0201422E9EEE6631 /* BadgeBluetooth.m */,
+				D8E8C5848BC25781833F9CD2 /* BadgeCore.h */,
+				1138EF90262B7A2F34FB5E10 /* BadgeCore.m */,
+				2017DEC8256B46C796EE9B4F /* BadgeFrames.h */,
+				CF3BB814CE83ADCF08E48A70 /* BadgeFrames.m */,
+				87A2B11E2275FB225F9D7869 /* draw.c */,
+				6A9D797911CBFC9A434CAA3C /* Stream.h */,
+				FAE37CC0D919BDBA57F6C910 /* Stream.m */,
+			);
+			name = src;
+			path = "../../badge-core/src";
+			sourceTree = "<group>";
+		};
+		919619F98C2C82D7E8C915C1 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				445C3C21D0DCD70F5084DEFB /* LiveUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		9379F538A1FD560941C5A3C1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A48A780B18CCB105B87CDC61 /* BadgeLive.app */,
+				086D17C73F9563CF12E1A8A2 /* BadgeLiveStatus.appex */,
+				DD3A7FA3871D83794CAB097D /* BadgeLiveTests.xctest */,
+				08CDE638031A6B4DAAF0548C /* BadgeLiveUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C4F27531B2B7A3318F77111C /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				30C762CF3C1D479673BB5A15 /* BadgeMobile.h */,
+				5C518401666706EAF2556EFB /* BadgeViews.swift */,
+				E33EA947C317C0B8DFB68EFA /* Radio.swift */,
+			);
+			name = ios;
+			path = "../../badge-core/ios";
+			sourceTree = "<group>";
+		};
+		C840F5E94B571ECAE47C473A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				609C75658B726A91A9076557 /* CoreBluetooth.framework */,
+				1AC4838FFC9562A6BBF6E462 /* CoreLocation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D593B4D0C3F6D1EF9969EFFE /* Status */ = {
+			isa = PBXGroup;
+			children = (
+				064110C7A70B58266C4B6039 /* BadgeLiveStatus.swift */,
+			);
+			path = Status;
+			sourceTree = "<group>";
+		};
+		F219DFE44AACE58382A50392 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				0A35397FBD4C20B06631EB26 /* StreamAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15A7FBE99F8C70DD91523C17 /* BadgeLive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E6344CDB2CF2DEB84A9554C /* Build configuration list for PBXNativeTarget "BadgeLive" */;
+			buildPhases = (
+				03C20267415D9BD4403AC143 /* Sources */,
+				BEDF55C6F4E5674547A0E702 /* Resources */,
+				54DF542870201ADB96B0C318 /* Frameworks */,
+				008755B9D187C69C5027C4A1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				896FF61FA52FD64177257233 /* PBXTargetDependency */,
+			);
+			name = BadgeLive;
+			packageProductDependencies = (
+			);
+			productName = BadgeLive;
+			productReference = A48A780B18CCB105B87CDC61 /* BadgeLive.app */;
+			productType = "com.apple.product-type.application";
+		};
+		836381A7A0D0925506F93072 /* BadgeLiveUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95287AE8BB2184B3009C7D84 /* Build configuration list for PBXNativeTarget "BadgeLiveUITests" */;
+			buildPhases = (
+				C0EAAF37F13AAD788D921680 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D5D6909F5CFCBE01C652E041 /* PBXTargetDependency */,
+			);
+			name = BadgeLiveUITests;
+			packageProductDependencies = (
+			);
+			productName = BadgeLiveUITests;
+			productReference = 08CDE638031A6B4DAAF0548C /* BadgeLiveUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		BC6EA5F197766466FC6E8C9B /* BadgeLiveStatus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C5039CDD971E57646EA8F29F /* Build configuration list for PBXNativeTarget "BadgeLiveStatus" */;
+			buildPhases = (
+				B97B99930C1DAE53B8ED88FF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BadgeLiveStatus;
+			packageProductDependencies = (
+			);
+			productName = BadgeLiveStatus;
+			productReference = 086D17C73F9563CF12E1A8A2 /* BadgeLiveStatus.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F1DD33723219BD412ECF9514 /* BadgeLiveTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0B961CF48C776A6A7F941B2A /* Build configuration list for PBXNativeTarget "BadgeLiveTests" */;
+			buildPhases = (
+				FF23BABA7E4C7D6F754F4590 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BA722E9704A5232C277055C /* PBXTargetDependency */,
+			);
+			name = BadgeLiveTests;
+			packageProductDependencies = (
+			);
+			productName = BadgeLiveTests;
+			productReference = DD3A7FA3871D83794CAB097D /* BadgeLiveTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1D98F5EC953ED17B97F582F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					836381A7A0D0925506F93072 = {
+						TestTargetID = 15A7FBE99F8C70DD91523C17;
+					};
+				};
+			};
+			buildConfigurationList = 9A05E909DED8FD45553F8E5B /* Build configuration list for PBXProject "BadgeLive" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 39F7216156D6019D950F3945;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9379F538A1FD560941C5A3C1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				15A7FBE99F8C70DD91523C17 /* BadgeLive */,
+				BC6EA5F197766466FC6E8C9B /* BadgeLiveStatus */,
+				F1DD33723219BD412ECF9514 /* BadgeLiveTests */,
+				836381A7A0D0925506F93072 /* BadgeLiveUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BEDF55C6F4E5674547A0E702 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6A0C2988924A5A2DBF1441A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03C20267415D9BD4403AC143 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3B85C371AC82857E3D79A61 /* BadgeBluetooth.m in Sources */,
+				49D1C32A3D061016522B5EFB /* BadgeCore.m in Sources */,
+				59ECBADB64F3D929A6A41145 /* BadgeFrames.m in Sources */,
+				B38F0588E0ADE31BF99710EA /* BadgeLiveApp.swift in Sources */,
+				26BBEF3BF7FC7DB13F495613 /* BadgeViews.swift in Sources */,
+				AEAC5C75F1C8C065E29843C4 /* LiveSession.swift in Sources */,
+				6D4294FE83F0957B777CE2DF /* LiveView.swift in Sources */,
+				C748F47270A7FCB587D699CF /* Location.swift in Sources */,
+				9864B047AD90F230DDC71A91 /* Radio.swift in Sources */,
+				A23D85E1EBC24DEE511FBADF /* Rotation.c in Sources */,
+				3723844724E64EFA236AE0A4 /* Sources.swift in Sources */,
+				435AB862F0E621A22EB818C1 /* Stream.m in Sources */,
+				59A010EBB0EC1D1256FD104A /* StreamActivity.swift in Sources */,
+				C8C873C7453272A963066E27 /* StreamAttributes.swift in Sources */,
+				F46B30BFA70FA4658D10EE89 /* draw.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B97B99930C1DAE53B8ED88FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5ED75DED7B1F3B33C587073B /* BadgeLiveStatus.swift in Sources */,
+				1B2BB5442942D8CD3AC7D74E /* StreamAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0EAAF37F13AAD788D921680 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B04CA8AB4928F518B42BECAF /* LiveUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF23BABA7E4C7D6F754F4590 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D154285C454F3B1F0833CFD8 /* LiveTests.swift in Sources */,
+				9C372B1F380997844EE34610 /* StreamingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2BA722E9704A5232C277055C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 15A7FBE99F8C70DD91523C17 /* BadgeLive */;
+			targetProxy = 53808D6483969CDCC2DA45DA /* PBXContainerItemProxy */;
+		};
+		896FF61FA52FD64177257233 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC6EA5F197766466FC6E8C9B /* BadgeLiveStatus */;
+			targetProxy = B0ECE7B81B0E67963800CFC4 /* PBXContainerItemProxy */;
+		};
+		D5D6909F5CFCBE01C652E041 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 15A7FBE99F8C70DD91523C17 /* BadgeLive */;
+			targetProxy = 127208B5AC3264C78789DD9A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09F4C8F1E02B884958F34DE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BadgeLive;
+			};
+			name = Release;
+		};
+		43B87DDB027724B3D5137B07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Badge Live";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Find LED badges and stream the display you select.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Show coordinates or a street address in the preview and on a streaming badge, including while your screen is locked.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4A0AC90C3098B2B9B297D091 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BadgeLive;
+			};
+			name = Debug;
+		};
+		53D20D1BBFC9BBEF5F9063D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				INFOPLIST_FILE = StatusInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.status;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		64F68E75BA1809566681C286 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				INFOPLIST_FILE = StatusInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.status;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6F7052EAF7D329B24252A3CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "../../badge-core/ios/BadgeMobile.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C778714A1F58DF55BD968C03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BadgeLive.app/BadgeLive";
+			};
+			name = Release;
+		};
+		C9CA3FC4A89999A53AFE2FE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BadgeLive.app/BadgeLive";
+			};
+			name = Debug;
+		};
+		CA1695B87E754278534A7B10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "../../badge-core/ios/BadgeMobile.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D0031E45A94BFCB00A280121 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Badge Live";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Find LED badges and stream the display you select.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Show coordinates or a street address in the preview and on a streaming badge, including while your screen is locked.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgelive.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B961CF48C776A6A7F941B2A /* Build configuration list for PBXNativeTarget "BadgeLiveTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9CA3FC4A89999A53AFE2FE8 /* Debug */,
+				C778714A1F58DF55BD968C03 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6E6344CDB2CF2DEB84A9554C /* Build configuration list for PBXNativeTarget "BadgeLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0031E45A94BFCB00A280121 /* Debug */,
+				43B87DDB027724B3D5137B07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		95287AE8BB2184B3009C7D84 /* Build configuration list for PBXNativeTarget "BadgeLiveUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A0AC90C3098B2B9B297D091 /* Debug */,
+				09F4C8F1E02B884958F34DE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A05E909DED8FD45553F8E5B /* Build configuration list for PBXProject "BadgeLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F7052EAF7D329B24252A3CC /* Debug */,
+				CA1695B87E754278534A7B10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C5039CDD971E57646EA8F29F /* Build configuration list for PBXNativeTarget "BadgeLiveStatus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64F68E75BA1809566681C286 /* Debug */,
+				53D20D1BBFC9BBEF5F9063D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1D98F5EC953ED17B97F582F2 /* Project object */;
+}

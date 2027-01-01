@@ -1,0 +1,241 @@
+[
+  {
+    "id": 4,
+    "slug": "lava",
+    "name": "Lava lamp",
+    "sample": 3,
+    "description": "Blobs merge and divide as they drift along the badge.",
+    "a": [
+      "Heat up",
+      "Cool down"
+    ],
+    "b": [
+      "Outline",
+      "Fill"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "deep",
+    "name": "Deep sea",
+    "sample": 18,
+    "description": "Follow the lure until the anglerfish comes out of the dark.",
+    "a": [
+      "More teeth",
+      "Fewer teeth"
+    ],
+    "b": [
+      "Bubbles",
+      "No bubbles"
+    ]
+  },
+  {
+    "id": 0,
+    "slug": "cat",
+    "name": "Pixel cat",
+    "sample": 0,
+    "description": "Pet the cat to show a heart, or pin the count beside it.",
+    "a": [
+      "Pet the cat"
+    ],
+    "b": [
+      "Show count",
+      "Hide count"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "space",
+    "name": "Spaceflight",
+    "sample": 5,
+    "description": "Fly through the star field.",
+    "a": [
+      "Boost",
+      "Cruise"
+    ],
+    "b": [
+      "Change lane"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "rain",
+    "name": "Rain",
+    "sample": 9,
+    "description": "Watch the drops fall and splash.",
+    "a": [
+      "Downpour",
+      "Light rain"
+    ],
+    "b": [
+      "Change wind"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "hourglass",
+    "name": "Hourglass",
+    "sample": 10,
+    "description": "The sand runs out and flows back through the neck.",
+    "a": [
+      "Flip",
+      "Flip"
+    ],
+    "b": [
+      "More sand",
+      "Less sand"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "waterfall",
+    "name": "Data waterfall",
+    "sample": 18,
+    "description": "A message emerges from falling bits.",
+    "a": [
+      "Denser",
+      "Sparser"
+    ],
+    "b": [
+      "Show CODE",
+      "Show 40C3"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "lightning",
+    "name": "Lightning",
+    "sample": 3,
+    "description": "A bolt branches across the display and fades to sparks.",
+    "a": [
+      "More forks",
+      "Fewer forks"
+    ],
+    "b": [
+      "Storm",
+      "Calm"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "demo",
+    "name": "Wireframe",
+    "sample": 4,
+    "description": "Three cubes spin in perspective. Switch to a twisting tunnel.",
+    "a": [
+      "Reverse",
+      "Forward"
+    ],
+    "b": [
+      "Tunnel",
+      "Cubes"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "dissolve",
+    "name": "Dissolve",
+    "sample": 4,
+    "description": "Letters scatter into particles and reassemble.",
+    "a": [
+      "Swirl",
+      "Straight"
+    ],
+    "b": [
+      "Start scattered",
+      "Start solid"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "garden",
+    "name": "Tiny garden",
+    "sample": 19,
+    "description": "Seeds sprout, flower and drift away on the wind.",
+    "a": [
+      "Big flowers",
+      "Small flowers"
+    ],
+    "b": [
+      "Wind",
+      "Calm"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "glitch",
+    "name": "Malfunction",
+    "sample": 17,
+    "description": "Stuck pixels spread until the display pretends to reboot.",
+    "a": [
+      "Scan lines",
+      "Hide lines"
+    ],
+    "b": [
+      "More damage",
+      "Less damage"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "contact",
+    "name": "Contagion",
+    "sample": 6,
+    "description": "Two simulated badges meet and exchange traits locally.",
+    "a": [
+      "Swap sides",
+      "Swap sides"
+    ],
+    "b": [
+      "Keep blend",
+      "Separate"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "gravity",
+    "name": "Gravity",
+    "sample": 1,
+    "description": "Sand falls and rewinds. Turn gravity with A.",
+    "a": [
+      "Pull left",
+      "Pull up",
+      "Pull right",
+      "Pull down"
+    ],
+    "b": [
+      "More sand",
+      "Less sand"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "battery",
+    "name": "Social Battery",
+    "sample": 0,
+    "description": "Upload all three messages. Tap the second badge button to switch.",
+    "lines": [
+      [
+        "COME",
+        "SAY HI!"
+      ],
+      [
+        "QUICK",
+        "CHAT OK"
+      ],
+      [
+        "PLEASE",
+        "NO CHAT"
+      ]
+    ],
+    "a": [
+      "Next message",
+      "Next message",
+      "Next message"
+    ],
+    "b": [
+      "Long dots",
+      "Short dots"
+    ]
+  }
+]

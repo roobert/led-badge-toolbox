@@ -1,0 +1,11 @@
+/TODO
+/notes/
+/riscv-none-embed-gcc-*/
+/badgemagic-firmware/
+
+build/
+builds/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store

@@ -1,0 +1,71 @@
+name: BadgeStudio
+options:
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CLANG_ENABLE_OBJC_ARC: YES
+    DEVELOPMENT_LANGUAGE: en
+    GCC_PREPROCESSOR_DEFINITIONS: "$(inherited) BADGE_STUDIO=1"
+    SWIFT_OBJC_BRIDGING_HEADER: ../../badge-core/ios/BadgeMobile.h
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  BadgeStudio:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Assets.xcassets
+      - ../../badge-core/ios
+      - path: ../../badge-core/src
+        excludes:
+          - BadgeWindow.*
+      - ../scenes
+      - ../Gallery.json
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgestudio.ios
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: 2
+        MARKETING_VERSION: "1.0"
+        INFOPLIST_KEY_CFBundleDisplayName: Badge Studio
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: Find LED badges and upload the animation you choose.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - sdk: CoreBluetooth.framework
+      - sdk: ImageIO.framework
+  BadgeStudioTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgestudio.ios.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: BadgeStudio
+  BadgeStudioUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgestudio.ios.uitests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: BadgeStudio
+    dependencies:
+      - target: BadgeStudio
+schemes:
+  BadgeStudio:
+    build:
+      targets:
+        BadgeStudio: all
+    test:
+      targets:
+        - BadgeStudioTests
+        - BadgeStudioUITests

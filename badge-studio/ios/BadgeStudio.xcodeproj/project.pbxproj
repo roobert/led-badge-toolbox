@@ -1,0 +1,653 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A6FA70AF7C273E12CA1C3CF /* Stream.m in Sources */ = {isa = PBXBuildFile; fileRef = 8422E760783A87561869E334 /* Stream.m */; };
+		0F52F01B4204BDBBB0E66612 /* scenes.c in Sources */ = {isa = PBXBuildFile; fileRef = 350E392DD131A21F0A5AB9F5 /* scenes.c */; };
+		0FB18563EEA65D647A68B3D1 /* Radio.swift in Sources */ = {isa = PBXBuildFile; fileRef = B393A7BD2CB2E5595166AB22 /* Radio.swift */; };
+		271DDECD503A4F0D611A307D /* StudioUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9EE93836A980B0F931FDEE0 /* StudioUITests.swift */; };
+		3CA601DBB2F2EB13C1C853EE /* Editor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2015F96C023455B76899E36 /* Editor.swift */; };
+		3F21A0EF5965A47B822C7D6D /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26414558F0C3A1BB3217BBC0 /* Sheets.swift */; };
+		433C7E031498E00F3B99A726 /* StudioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D9D2B9C5C71ACE7EB23BA0 /* StudioTests.swift */; };
+		60BDFACF7AFA3E3CA4A2DFBB /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA12B68888FEDC0CCC314355 /* ImageIO.framework */; };
+		61554ED1F105919447AA04AF /* BadgeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F869523ED823D1FA2225646C /* BadgeViews.swift */; };
+		63EB7A096FD2A7A1A669558A /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2054294BBDD60CD616B4D3D3 /* CoreBluetooth.framework */; };
+		6F92ACFBF529EBE058CEAA5F /* BadgeFrames.m in Sources */ = {isa = PBXBuildFile; fileRef = C4F7E781BDB0EAD5AA0D786C /* BadgeFrames.m */; };
+		8781AD085CDD247DA6C4B457 /* BadgeCore.m in Sources */ = {isa = PBXBuildFile; fileRef = FDF27182FC0C00D5106F1929 /* BadgeCore.m */; };
+		8D64C1E4681CA199F1BF2B66 /* gallery.c in Sources */ = {isa = PBXBuildFile; fileRef = 14F56FB25D7B495244ADD16B /* gallery.c */; };
+		8F6F973700B124B1F614AC4E /* draw.c in Sources */ = {isa = PBXBuildFile; fileRef = 238EBB35AB09FA9A91D3A56C /* draw.c */; };
+		C296B6FDA19A284EE0A473B5 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8BA1287A9698A49ABF09217 /* StudioView.swift */; };
+		DB0354CE178713E66A23748F /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925EC12DB3BA16795EC91B02 /* Artwork.swift */; };
+		DD9CE67AF4008AF951D55375 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CA79943F0DB69EA03961182 /* Assets.xcassets */; };
+		E70C687E8D4559E75AD39C12 /* BadgeBluetooth.m in Sources */ = {isa = PBXBuildFile; fileRef = F32E9E42555FA0BF2D09FFBB /* BadgeBluetooth.m */; };
+		E784AE694A389BDB5272536E /* BadgeImages.m in Sources */ = {isa = PBXBuildFile; fileRef = 3B77C282C2207E7C5454F463 /* BadgeImages.m */; };
+		EBA27B71763EAC73889DED5A /* Gallery.json in Resources */ = {isa = PBXBuildFile; fileRef = 6E0BA2A64C396D4397BD94C3 /* Gallery.json */; };
+		EDFC316AFD815BB3B134697A /* BadgeStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED478BC2197A6BD1BA03447 /* BadgeStudioApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		51EBB9B9F48710946E1675BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7529C5A79E200BBBE367E939 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21FA7A83C31C8D0D848B6D3B;
+			remoteInfo = BadgeStudio;
+		};
+		61BD73A3C6A14A6F14723288 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7529C5A79E200BBBE367E939 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21FA7A83C31C8D0D848B6D3B;
+			remoteInfo = BadgeStudio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1468F3DC8CB95A2B5218BC0A /* BadgeCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeCore.h; sourceTree = "<group>"; };
+		148376B3E7BC99B7986D1355 /* BadgeStudioTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BadgeStudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		14F56FB25D7B495244ADD16B /* gallery.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = gallery.c; sourceTree = "<group>"; };
+		2054294BBDD60CD616B4D3D3 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		238EBB35AB09FA9A91D3A56C /* draw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = draw.c; sourceTree = "<group>"; };
+		26414558F0C3A1BB3217BBC0 /* Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		26D85CF39B39A8E83A391C39 /* BadgeBluetooth.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeBluetooth.h; sourceTree = "<group>"; };
+		2D271EA803C48E446E98C850 /* BadgeImages.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeImages.h; sourceTree = "<group>"; };
+		3101A293E4BD45561E500490 /* BadgeFrames.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeFrames.h; sourceTree = "<group>"; };
+		350E392DD131A21F0A5AB9F5 /* scenes.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = scenes.c; sourceTree = "<group>"; };
+		3B77C282C2207E7C5454F463 /* BadgeImages.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeImages.m; sourceTree = "<group>"; };
+		575922DC3303F9BBB59126D0 /* badge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = badge.h; sourceTree = "<group>"; };
+		5F716B5B795DA811532DDBD0 /* Stream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Stream.h; sourceTree = "<group>"; };
+		62F43B20590C0917BFF3DDC5 /* BadgeMobile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BadgeMobile.h; sourceTree = "<group>"; };
+		6E0BA2A64C396D4397BD94C3 /* Gallery.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Gallery.json; sourceTree = "<group>"; };
+		8422E760783A87561869E334 /* Stream.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Stream.m; sourceTree = "<group>"; };
+		925EC12DB3BA16795EC91B02 /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		9C8F308689CC671996187938 /* BadgeStudio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BadgeStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CA79943F0DB69EA03961182 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0D9D2B9C5C71ACE7EB23BA0 /* StudioTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioTests.swift; sourceTree = "<group>"; };
+		B2D8523663F147EDC2101BFD /* badge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = badge.h; sourceTree = "<group>"; };
+		B393A7BD2CB2E5595166AB22 /* Radio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Radio.swift; sourceTree = "<group>"; };
+		BA12B68888FEDC0CCC314355 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = System/Library/Frameworks/ImageIO.framework; sourceTree = SDKROOT; };
+		C4F7E781BDB0EAD5AA0D786C /* BadgeFrames.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeFrames.m; sourceTree = "<group>"; };
+		E8BA1287A9698A49ABF09217 /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		F2015F96C023455B76899E36 /* Editor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editor.swift; sourceTree = "<group>"; };
+		F2AE582D179F6CE16C6B3F62 /* BadgeStudioUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BadgeStudioUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F32E9E42555FA0BF2D09FFBB /* BadgeBluetooth.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeBluetooth.m; sourceTree = "<group>"; };
+		F869523ED823D1FA2225646C /* BadgeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeViews.swift; sourceTree = "<group>"; };
+		F9EE93836A980B0F931FDEE0 /* StudioUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioUITests.swift; sourceTree = "<group>"; };
+		FDF27182FC0C00D5106F1929 /* BadgeCore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BadgeCore.m; sourceTree = "<group>"; };
+		FED478BC2197A6BD1BA03447 /* BadgeStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeStudioApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		412B561834A5415C0F061F60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63EB7A096FD2A7A1A669558A /* CoreBluetooth.framework in Frameworks */,
+				60BDFACF7AFA3E3CA4A2DFBB /* ImageIO.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		098C012BA0ACEBD4535A5D7D /* scenes */ = {
+			isa = PBXGroup;
+			children = (
+				575922DC3303F9BBB59126D0 /* badge.h */,
+				14F56FB25D7B495244ADD16B /* gallery.c */,
+				350E392DD131A21F0A5AB9F5 /* scenes.c */,
+			);
+			name = scenes;
+			path = ../scenes;
+			sourceTree = "<group>";
+		};
+		4B887469D6DE601E420809F0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2054294BBDD60CD616B4D3D3 /* CoreBluetooth.framework */,
+				BA12B68888FEDC0CCC314355 /* ImageIO.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4DB1E40F90A77ADDEB2B1E7A /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				62F43B20590C0917BFF3DDC5 /* BadgeMobile.h */,
+				F869523ED823D1FA2225646C /* BadgeViews.swift */,
+				B393A7BD2CB2E5595166AB22 /* Radio.swift */,
+			);
+			name = ios;
+			path = "../../badge-core/ios";
+			sourceTree = "<group>";
+		};
+		5064CDAC8CF918496F3DDCC5 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				F9EE93836A980B0F931FDEE0 /* StudioUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		5BF2E85750C204C4320FE537 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				B2D8523663F147EDC2101BFD /* badge.h */,
+				26D85CF39B39A8E83A391C39 /* BadgeBluetooth.h */,
+				F32E9E42555FA0BF2D09FFBB /* BadgeBluetooth.m */,
+				1468F3DC8CB95A2B5218BC0A /* BadgeCore.h */,
+				FDF27182FC0C00D5106F1929 /* BadgeCore.m */,
+				3101A293E4BD45561E500490 /* BadgeFrames.h */,
+				C4F7E781BDB0EAD5AA0D786C /* BadgeFrames.m */,
+				2D271EA803C48E446E98C850 /* BadgeImages.h */,
+				3B77C282C2207E7C5454F463 /* BadgeImages.m */,
+				238EBB35AB09FA9A91D3A56C /* draw.c */,
+				5F716B5B795DA811532DDBD0 /* Stream.h */,
+				8422E760783A87561869E334 /* Stream.m */,
+			);
+			name = src;
+			path = "../../badge-core/src";
+			sourceTree = "<group>";
+		};
+		7190EB46CD70CF7AF0E507B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C8F308689CC671996187938 /* BadgeStudio.app */,
+				148376B3E7BC99B7986D1355 /* BadgeStudioTests.xctest */,
+				F2AE582D179F6CE16C6B3F62 /* BadgeStudioUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80128E79244450F3A0E080C7 /* badge-studio */ = {
+			isa = PBXGroup;
+			children = (
+				6E0BA2A64C396D4397BD94C3 /* Gallery.json */,
+			);
+			name = "badge-studio";
+			path = ..;
+			sourceTree = "<group>";
+		};
+		8E56D44AD128B709BC2956A5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				925EC12DB3BA16795EC91B02 /* Artwork.swift */,
+				FED478BC2197A6BD1BA03447 /* BadgeStudioApp.swift */,
+				F2015F96C023455B76899E36 /* Editor.swift */,
+				26414558F0C3A1BB3217BBC0 /* Sheets.swift */,
+				E8BA1287A9698A49ABF09217 /* StudioView.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		9CEC68B5177DB0BA767C682A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B0D9D2B9C5C71ACE7EB23BA0 /* StudioTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		AEB58588959C724DB6C60366 = {
+			isa = PBXGroup;
+			children = (
+				9CA79943F0DB69EA03961182 /* Assets.xcassets */,
+				80128E79244450F3A0E080C7 /* badge-studio */,
+				4DB1E40F90A77ADDEB2B1E7A /* ios */,
+				098C012BA0ACEBD4535A5D7D /* scenes */,
+				8E56D44AD128B709BC2956A5 /* Sources */,
+				5BF2E85750C204C4320FE537 /* src */,
+				9CEC68B5177DB0BA767C682A /* Tests */,
+				5064CDAC8CF918496F3DDCC5 /* UITests */,
+				4B887469D6DE601E420809F0 /* Frameworks */,
+				7190EB46CD70CF7AF0E507B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C4E38D5F71BC0A2124C5F08 /* BadgeStudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 009DB111302BAFA0D46E2EB1 /* Build configuration list for PBXNativeTarget "BadgeStudioTests" */;
+			buildPhases = (
+				DEEA410B6C38AD74AEED2B1D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0F65DE0E04341F105A756893 /* PBXTargetDependency */,
+			);
+			name = BadgeStudioTests;
+			packageProductDependencies = (
+			);
+			productName = BadgeStudioTests;
+			productReference = 148376B3E7BC99B7986D1355 /* BadgeStudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		21FA7A83C31C8D0D848B6D3B /* BadgeStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C63F679FC11E4EA8ABBC413 /* Build configuration list for PBXNativeTarget "BadgeStudio" */;
+			buildPhases = (
+				6E3F287CF3EE5D6604294BD3 /* Sources */,
+				645B1092FEB131DDD95FDC32 /* Resources */,
+				412B561834A5415C0F061F60 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BadgeStudio;
+			packageProductDependencies = (
+			);
+			productName = BadgeStudio;
+			productReference = 9C8F308689CC671996187938 /* BadgeStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E49C0BF2A1C726278BCF44EC /* BadgeStudioUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050DB7486FA16874572F61F7 /* Build configuration list for PBXNativeTarget "BadgeStudioUITests" */;
+			buildPhases = (
+				9C0BE437F5E0F44507F3D5BD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				77A3D855908AF43A1B348034 /* PBXTargetDependency */,
+			);
+			name = BadgeStudioUITests;
+			packageProductDependencies = (
+			);
+			productName = BadgeStudioUITests;
+			productReference = F2AE582D179F6CE16C6B3F62 /* BadgeStudioUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7529C5A79E200BBBE367E939 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E49C0BF2A1C726278BCF44EC = {
+						TestTargetID = 21FA7A83C31C8D0D848B6D3B;
+					};
+				};
+			};
+			buildConfigurationList = CA18A8B21407B71A3164C0C0 /* Build configuration list for PBXProject "BadgeStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AEB58588959C724DB6C60366;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7190EB46CD70CF7AF0E507B8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				21FA7A83C31C8D0D848B6D3B /* BadgeStudio */,
+				0C4E38D5F71BC0A2124C5F08 /* BadgeStudioTests */,
+				E49C0BF2A1C726278BCF44EC /* BadgeStudioUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		645B1092FEB131DDD95FDC32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD9CE67AF4008AF951D55375 /* Assets.xcassets in Resources */,
+				EBA27B71763EAC73889DED5A /* Gallery.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E3F287CF3EE5D6604294BD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB0354CE178713E66A23748F /* Artwork.swift in Sources */,
+				E70C687E8D4559E75AD39C12 /* BadgeBluetooth.m in Sources */,
+				8781AD085CDD247DA6C4B457 /* BadgeCore.m in Sources */,
+				6F92ACFBF529EBE058CEAA5F /* BadgeFrames.m in Sources */,
+				E784AE694A389BDB5272536E /* BadgeImages.m in Sources */,
+				EDFC316AFD815BB3B134697A /* BadgeStudioApp.swift in Sources */,
+				61554ED1F105919447AA04AF /* BadgeViews.swift in Sources */,
+				3CA601DBB2F2EB13C1C853EE /* Editor.swift in Sources */,
+				0FB18563EEA65D647A68B3D1 /* Radio.swift in Sources */,
+				3F21A0EF5965A47B822C7D6D /* Sheets.swift in Sources */,
+				0A6FA70AF7C273E12CA1C3CF /* Stream.m in Sources */,
+				C296B6FDA19A284EE0A473B5 /* StudioView.swift in Sources */,
+				8F6F973700B124B1F614AC4E /* draw.c in Sources */,
+				8D64C1E4681CA199F1BF2B66 /* gallery.c in Sources */,
+				0F52F01B4204BDBBB0E66612 /* scenes.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C0BE437F5E0F44507F3D5BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				271DDECD503A4F0D611A307D /* StudioUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEEA410B6C38AD74AEED2B1D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				433C7E031498E00F3B99A726 /* StudioTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0F65DE0E04341F105A756893 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 21FA7A83C31C8D0D848B6D3B /* BadgeStudio */;
+			targetProxy = 61BD73A3C6A14A6F14723288 /* PBXContainerItemProxy */;
+		};
+		77A3D855908AF43A1B348034 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 21FA7A83C31C8D0D848B6D3B /* BadgeStudio */;
+			targetProxy = 51EBB9B9F48710946E1675BD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13BAB8CD6CAD4CA9C706FE08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BadgeStudio;
+			};
+			name = Debug;
+		};
+		25F2FB85586D912110173249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited) BADGE_STUDIO=1";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "../../badge-core/ios/BadgeMobile.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		54A4E9F0B8B0D5347D3B9E38 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BadgeStudio;
+			};
+			name = Release;
+		};
+		59738E721FFEB324AB217552 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Badge Studio";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Find LED badges and upload the animation you choose.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		67AAD52710AD484EB2071B50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BadgeStudio.app/BadgeStudio";
+			};
+			name = Debug;
+		};
+		8F728267C5CB1EED04138CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Badge Studio";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Find LED badges and upload the animation you choose.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A9624B3221347D8136A5D58A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited) BADGE_STUDIO=1";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "../../badge-core/ios/BadgeMobile.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D11920EE5CD32BF4B68BF148 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.badgestudio.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BadgeStudio.app/BadgeStudio";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		009DB111302BAFA0D46E2EB1 /* Build configuration list for PBXNativeTarget "BadgeStudioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67AAD52710AD484EB2071B50 /* Debug */,
+				D11920EE5CD32BF4B68BF148 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		050DB7486FA16874572F61F7 /* Build configuration list for PBXNativeTarget "BadgeStudioUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13BAB8CD6CAD4CA9C706FE08 /* Debug */,
+				54A4E9F0B8B0D5347D3B9E38 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3C63F679FC11E4EA8ABBC413 /* Build configuration list for PBXNativeTarget "BadgeStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F728267C5CB1EED04138CBA /* Debug */,
+				59738E721FFEB324AB217552 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA18A8B21407B71A3164C0C0 /* Build configuration list for PBXProject "BadgeStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9624B3221347D8136A5D58A /* Debug */,
+				25F2FB85586D912110173249 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7529C5A79E200BBBE367E939 /* Project object */;
+}

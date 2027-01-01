@@ -1,0 +1,98 @@
+name: BadgeLive
+options:
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CLANG_ENABLE_OBJC_ARC: YES
+    DEVELOPMENT_LANGUAGE: en
+    SWIFT_OBJC_BRIDGING_HEADER: ../../badge-core/ios/BadgeMobile.h
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  BadgeLive:
+    type: application
+    platform: iOS
+    info:
+      path: Info.plist
+      properties:
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIBackgroundModes: [bluetooth-central, location]
+        NSSupportsLiveActivities: true
+    sources:
+      - Sources
+      - Shared
+      - Assets.xcassets
+      - ../../badge-core/ios
+      - path: ../../badge-core/src
+        excludes:
+          - BadgeWindow.*
+          - BadgeImages.*
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgelive.ios
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: 3
+        MARKETING_VERSION: "1.0"
+        INFOPLIST_KEY_CFBundleDisplayName: Badge Live
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: Find LED badges and stream the display you select.
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: Show coordinates or a street address in the preview and on a streaming badge, including while your screen is locked.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: BadgeLiveStatus
+        embed: true
+      - sdk: CoreBluetooth.framework
+      - sdk: CoreLocation.framework
+  BadgeLiveStatus:
+    type: app-extension
+    platform: iOS
+    sources: [Shared, Status]
+    info:
+      path: StatusInfo.plist
+      properties:
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        CFBundleDisplayName: Badge Live
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgelive.ios.status
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        CURRENT_PROJECT_VERSION: 3
+        MARKETING_VERSION: "1.0"
+  BadgeLiveTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgelive.ios.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: BadgeLive
+  BadgeLiveUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.badgelive.ios.uitests
+        SWIFT_OBJC_BRIDGING_HEADER: ""
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: BadgeLive
+    dependencies:
+      - target: BadgeLive
+schemes:
+  BadgeLive:
+    build:
+      targets:
+        BadgeLive: all
+    test:
+      targets:
+        - BadgeLiveTests
+        - BadgeLiveUITests
