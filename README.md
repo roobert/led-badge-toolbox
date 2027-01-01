@@ -8,9 +8,11 @@ Create animations and stream live data to 44 × 11 LED badges from macOS, iPhone
 
 [![Badge Manager on macOS showing the steps to select firmware, detect the badge and flash it](docs/screenshots/badge-manager-macos.png)](docs/screenshots/badge-manager-macos.png)
 
-[![Badge Studio on iPhone playing the default 40C3 Dissolve animation](docs/screenshots/badge-studio-ios.png)](docs/screenshots/badge-studio-ios.png)
-
-[![Badge Live on iPhone showing the default two-line clock preview and badge scan controls](docs/screenshots/badge-live-ios.png)](docs/screenshots/badge-live-ios.png)
+<p align="center">
+  <a href="docs/screenshots/badge-studio-ios.png"><img src="docs/screenshots/badge-studio-ios.png" width="25%" alt="Badge Studio on iPhone playing the default 40C3 Dissolve animation"></a>
+  &nbsp;&nbsp;
+  <a href="docs/screenshots/badge-live-ios.png"><img src="docs/screenshots/badge-live-ios.png" width="25%" alt="Badge Live on iPhone showing the default two-line clock preview and badge scan controls"></a>
+</p>
 
 | App | What you can do | Platforms |
 | --- | --- | --- |
