@@ -2,19 +2,15 @@
 
 Create animations and stream live data to 44 × 11 LED badges from macOS, iPhone or iPad. The Mac tools also let you manage firmware and test Bluetooth connections.
 
-<p align="center">
-  <a href="docs/screenshots/badge-studio-macos.png"><img src="docs/screenshots/badge-studio-macos.png" width="32%" alt="Badge Studio on macOS editing the 40C3 Dissolve animation"></a>
-  &nbsp;
-  <a href="docs/screenshots/badge-live-macos.png"><img src="docs/screenshots/badge-live-macos.png" width="32%" alt="Badge Live on macOS previewing a two-line clock and date"></a>
-  &nbsp;
-  <a href="docs/screenshots/badge-manager-macos.png"><img src="docs/screenshots/badge-manager-macos.png" width="32%" alt="Badge Manager on macOS showing the steps to select firmware, detect the badge and flash it"></a>
-</p>
+[![Badge Studio on macOS editing the 40C3 Dissolve animation](docs/screenshots/badge-studio-macos.png)](docs/screenshots/badge-studio-macos.png)
 
-<p align="center">
-  <a href="docs/screenshots/badge-studio-ios.png"><img src="docs/screenshots/badge-studio-ios.png" width="25%" alt="Badge Studio on iPhone playing the default 40C3 Dissolve animation"></a>
-  &nbsp;&nbsp;
-  <a href="docs/screenshots/badge-live-ios.png"><img src="docs/screenshots/badge-live-ios.png" width="25%" alt="Badge Live on iPhone showing the default two-line clock preview and badge scan controls"></a>
-</p>
+[![Badge Live on macOS previewing a two-line clock and date](docs/screenshots/badge-live-macos.png)](docs/screenshots/badge-live-macos.png)
+
+[![Badge Manager on macOS showing the steps to select firmware, detect the badge and flash it](docs/screenshots/badge-manager-macos.png)](docs/screenshots/badge-manager-macos.png)
+
+[![Badge Studio on iPhone playing the default 40C3 Dissolve animation](docs/screenshots/badge-studio-ios.png)](docs/screenshots/badge-studio-ios.png)
+
+[![Badge Live on iPhone showing the default two-line clock preview and badge scan controls](docs/screenshots/badge-live-ios.png)](docs/screenshots/badge-live-ios.png)
 
 | App | What you can do | Platforms |
 | --- | --- | --- |
