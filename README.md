@@ -12,14 +12,21 @@ Create animations and stream live data to 44 × 11 LED badges from macOS, iPhone
 
 ## Get started
 
-With macOS developer tools installed, run these commands from the repository root.
+With macOS developer tools installed, run the commands for your app from the repository root.
+
+**Badge Studio** supports stock USB uploads.
 
 ```sh
 make -C badge-studio test
 make -C badge-studio run
 ```
 
-Studio supports stock USB uploads. Live requires [streaming firmware](https://github.com/roobert/badgemagic-firmware/tree/b1144c). Check the [Manager guide](badge-manager/) for badge compatibility before installing firmware.
+**Badge Live** requires [streaming firmware](https://github.com/roobert/badgemagic-firmware/tree/b1144c) to stream to a badge. Check the [Manager guide](badge-manager/) for badge compatibility before installing firmware.
+
+```sh
+make -C badge-live test
+make -C badge-live run
+```
 
 For iPhone and iPad, follow the [Studio](badge-studio/ios/) or [Live](badge-live/ios/) setup guide. Both Xcode projects use [Badge Core](badge-core/) directly. The Mac apps that use Core include source snapshots.
 
